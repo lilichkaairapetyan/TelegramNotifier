@@ -1,0 +1,13 @@
+Commit history (one commit per implemented stage) - created 2025-11-26T07:13:43.974818Z
+
+1) init: project skeleton, Program.cs and project config
+2) add: BotService class with SendFormattedMessageAsync (sendMessage)
+3) add: SendPhotoAsync implementation (sendPhoto)
+4) add: SendAudioAsync implementation (sendAudio)
+5) add: SendVoiceAsync implementation (sendVoice)
+6) add: SendVideoAsync implementation (sendVideo)
+7) add: SendMediaGroupAsync implementation (sendMediaGroup)
+8) add: SendLocationAsync implementation (sendLocation)
+9) add: SendContactAsync implementation (sendContact)
+10) add: SendPollAsync implementation (sendPoll)
+11) docs: README, appsettings.json sample, report.docx
